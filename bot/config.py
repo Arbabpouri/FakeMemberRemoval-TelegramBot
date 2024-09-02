@@ -1,17 +1,24 @@
 from telethon import TelegramClient
-
+from string import ascii_letters, digits
 
 class Config:
     
     SESSION_NAME = "NovinMemberCheckerBot"
     API_ID = 12345678
     API_HASH = "your_api_hash_here"
-    # BOT_TOKEN = "123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11"
-    # PHONE_NUMBER = "+"
     ADMINS = [
         2056493966, 
     ]
 
+
+PERSIAN_CHARACTERS = [
+    'ا', 'ب', 'پ', 'ت', 'ث', 'ج', 'چ', 'ح', 'خ',
+    'د', 'ذ', 'ر', 'ز', 'ژ', 'س', 'ش', 'ص', 'ض',
+    'ط', 'ظ', 'ع', 'غ', 'ف', 'ق', 'ک', 'گ', 'ل',
+    'م', 'ن', 'و', 'ه', 'ی'
+]
+    
+ALL_CHARACTERS = list(ascii_letters) + list(digits) + PERSIAN_CHARACTERS
 
 bot = TelegramClient(
     session=Config.SESSION_NAME,
