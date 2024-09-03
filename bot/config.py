@@ -4,8 +4,8 @@ from string import ascii_letters, digits
 class Config:
     
     SESSION_NAME = "NovinMemberCheckerBot"
-    API_ID = 12345678
-    API_HASH = "your_api_hash_here"
+    API_ID = 123
+    API_HASH = ""
     ADMINS = [
         2056493966, 
     ]
